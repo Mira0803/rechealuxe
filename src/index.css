@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+/* @keyframes auto-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.auto-scroll {
+  animation: auto-scroll 35s linear infinite;
+}
+
+.auto-scroll:hover {
+  animation-play-state: paused;
+} */
